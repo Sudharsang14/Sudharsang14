@@ -9,7 +9,6 @@
 ### 🚀 About Me  
 - 🌱 I’m currently learning *Artificial Intelligence, Data Science, and Machine Learning*  
 - 🤝 I’m looking to collaborate on *AI/ML, NLP, and Data Science projects*  
-- 🔭 I’m currently working on *Fake Job Posting Detector (NLP + ML)*  
 - 💡 Interested in *Cloud, Big Data, and AI Applications*  
 - ⚡ Fun fact: Tech is an art and I am an artist
 
