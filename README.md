@@ -33,8 +33,7 @@
 ---
 
 ### 📌 Projects  
-- 📝 *AI Resume Classifier* – Built a model to classify resumes into job categories using NLP.  
-- 🔍 *Fake Job Posting Detector* – Detects fraudulent job postings using ML and text analysis.  
+- 📝 *AI Resume Classifier* – Built a model to classify resumes into job categories.  
 - 🎤 *Crime Prevention through Scream Detection* – An AI-based audio recognition project for public safety.  
 
 ---
