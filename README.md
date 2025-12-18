@@ -16,7 +16,7 @@
 
 ### 🛠 Skills  
 
-**Programming:** Python, C, SQL  
+**Programming:** Python, C++, SQL  
 
 **Data Analysis:** Excel, Pandas, NumPy, Data Cleaning, EDA  
 
