@@ -125,29 +125,14 @@ Vels University, Chennai
 
 ---
 
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=Sudharsang14&show_icons=true&theme=tokyonight&hide_border=true" />
-
-<img width="48%" src="https://streak-stats.demolab.com?user=Sudharsang14&theme=tokyonight&hide_border=true" />
-
-<br/>
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sudharsang14&layout=compact&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
+# 📊 GitHub Stats:
+![](https://github-readme-stats.vercel.app/api?username=Sudharsang14&theme=date_night&hide_border=false&include_all_commits=true&count_private=false)<br/>
+![](https://nirzak-streak-stats.vercel.app/?user=Sudharsang14&theme=date_night&hide_border=false)<br/>
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=Sudharsang14&theme=date_night&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
 
 ## 🏆 GitHub Trophies
+![](https://github-profile-trophy.vercel.app/?username=Sudharsang14&theme=date_night&no-frame=false&no-bg=true&margin-w=4)
 
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=Sudharsang14&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4" />
-
-</div>
 
 ## 🌐 Connect With Me
 
