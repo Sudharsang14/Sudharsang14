@@ -129,11 +129,13 @@ Vels University, Chennai
 
 <div align="center">
 
-![](https://github-readme-stats.vercel.app/api?username=Sudharsang14&theme=tokyonight&hide_border=true&show_icons=true)
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=Sudharsang14&show_icons=true&theme=tokyonight&hide_border=true" />
 
-![](https://nirzak-streak-stats.vercel.app/?user=Sudharsang14&theme=tokyonight&hide_border=true)
+<img width="48%" src="https://streak-stats.demolab.com?user=Sudharsang14&theme=tokyonight&hide_border=true" />
 
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Sudharsang14&theme=tokyonight&hide_border=true&layout=compact)
+<br/>
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sudharsang14&layout=compact&theme=tokyonight&hide_border=true" />
 
 </div>
 
@@ -141,9 +143,11 @@ Vels University, Chennai
 
 ## 🏆 GitHub Trophies
 
-![](https://github-profile-trophy.vercel.app/?username=Sudharsang14&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4)
+<div align="center">
 
----
+<img src="https://github-profile-trophy.vercel.app/?username=Sudharsang14&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4" />
+
+</div>
 
 ## 🌐 Connect With Me
 
