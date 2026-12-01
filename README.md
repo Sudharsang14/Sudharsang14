@@ -125,14 +125,6 @@ Vels University, Chennai
 
 ---
 
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Sudharsang14&theme=date_night&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Sudharsang14&theme=date_night&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Sudharsang14&theme=date_night&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Sudharsang14&theme=date_night&no-frame=false&no-bg=true&margin-w=4)
-
 
 ## 🌐 Connect With Me
 
