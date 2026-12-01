@@ -1,71 +1,172 @@
-# 👋 Hi, I’m Sudharsan G
+# 👋 Hi, I'm Sudharsan G
 
-💻 *B.Tech CSE (AI & Data Science) | 3rd Year Student | AI & ML Enthusiast*  
+### 💻 AI & ML Engineer | B.Tech Artificial Intelligence & Data Science
 
-📧 *Email:* sudharsang0714@gmail.com  
+🚀 Passionate about building intelligent solutions using Machine Learning, 
+Artificial Intelligence, and Data Analytics.
 
----
-
-### 🚀 About Me  
-- 🌱 I’m currently learning *Artificial Intelligence, Data Science, and Machine Learning*  
-- 🤝 I’m looking to collaborate on *AI/ML, NLP, and Data Science projects*  
-- 💡 Interested in *Cloud, Big Data, and AI Applications*  
-- ⚡ Fun fact: Tech is an art and I am an artist
+📍 Chennai, India
 
 ---
 
-### 🛠 Skills  
+## 🚀 About Me
 
-**Programming:** Python, C++, SQL  
-
-**Data Analysis:** Excel, Pandas, NumPy, Data Cleaning, EDA  
-
-**Machine Learning:** Scikit-learn, Supervised & Unsupervised Learning  
-
-**Deep Learning:** Keras, TensorFlow  
-
-**Natural Language Processing (NLP):** NLTK, SpaCy, Text Preprocessing, Sentiment Analysis, Transformers (Hugging Face)  
-
-**Visualization:** Matplotlib, Seaborn  
-
-**Tools:** Jupyter Notebook, Google Colab, GitHub
+- 🎓 B.Tech Artificial Intelligence & Data Science student at Vels University.
+- 🤖 Interested in Artificial Intelligence, Machine Learning and Data Science.
+- 💻 Hands-on experience in developing and implementing ML models.
+- 📊 Skilled in data preprocessing, feature engineering and model evaluation.
+- 🌱 Continuously exploring new AI technologies and practical applications.
+- 🤝 Open to collaborating on AI/ML and Data Science projects.
 
 ---
 
-### 📌 Projects  
-- 📝 *AI Resume Classifier* – Built a model to classify resumes into job categories.  
-- 🎤 *Crime Prevention through Scream Detection* – An AI-based audio recognition project for public safety.  
+## 🛠️ Technical Skills
+
+### 👨‍💻 Programming Languages
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+
+### 🤖 Machine Learning & AI
+![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+
+### 📊 Data Analysis & Visualization
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Power BI](https://img.shields.io/badge/PowerBI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-ffffff?style=for-the-badge&logo=matplotlib&logoColor=black)
+![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge)
+
+### 🔧 Tools & Platforms
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+![Google Colab](https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=black)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
 ---
 
-### 🌐 Connect with Me  
-- LinkedIn: [https://www.linkedin.com/in/sudharsang0714]  
-- GitHub: [https://github.com/Sudharsang14]  
-- Email: sudharsang0714@gmail.com
+## 💼 Professional Experience
 
-  <!-- Snake Game Repo View -->
+### 🔹 Machine Learning Intern | Codtech IT Solutions
+📅 December 2025 – January 2026
+
+- Developed end-to-end Machine Learning pipelines for predictive analytics.
+- Performed data preprocessing and feature engineering.
+- Evaluated ML models to improve prediction accuracy and reliability.
+- Applied statistical analysis and model validation techniques.
+
+### 🔹 Machine Learning Intern | Cognifyz Technologies
+📅 March 2026 – April 2026
+
+- Implemented data cleaning and feature engineering pipelines.
+- Performed Exploratory Data Analysis (EDA).
+- Identified patterns, anomalies and data quality issues.
+- Trained and evaluated Machine Learning models using validation splits.
+
+---
+
+## 🚀 Featured Projects
+
+### 🏥 1. Fertility Treatment Prediction System
+
+A Machine Learning-based Clinical Decision Support System designed to predict fertility treatment types and success probabilities using patient clinical data.
+
+**Key Features:**
+- Machine Learning-based treatment prediction.
+- Patient similarity analysis.
+- Explainable AI using SHAP.
+- Structured patient data management using MySQL.
+- Automated clinical PDF report generation.
+
+**Tech Stack:** Python, Scikit-learn, SHAP, Pandas, NumPy, MySQL, Matplotlib.
+
+---
+
+### 🎤 2. AudioRisk Detection System
+
+An AI-powered audio recognition system designed to detect and classify potentially risky audio using Machine Learning and audio signal processing.
+
+**Key Features:**
+- MFCC-based audio feature extraction.
+- Dual-model ensemble using SVM and MLP.
+- Audio classification and risk assessment.
+- Flask-based web application.
+- Automated Telegram alert notifications.
+- Risk classification: High Risk / Medium Risk / No Risk.
+
+**Tech Stack:** Python, Scikit-learn, Flask, Librosa, Telegram API, NumPy, Pandas.
+
+---
+
+## 🏆 Certifications & Achievements
+
+- 🥇 1st Place – Tech Empire Quest, Rajalakshmi Engineering College.
+- 📜 Data Science Job Simulation – British Airways.
+- 📜 Data Analytics Job Simulation – Deloitte.
+- 📜 Data Visualisation: Empowering Business with Effective Insights – TATA.
+- ☁️ Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate.
+- 🐍 Python Programming – GUVI.
+
+---
+
+## 🎓 Education
+
+**B.Tech – Artificial Intelligence and Data Science**
+
+Vels University, Chennai
+
+📅 2023 – 2027
+
+📊 CGPA: 8.44 / 10
+
+---
+
+## 📊 GitHub Statistics
 
 <div align="center">
-  <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
+
+![](https://github-readme-stats.vercel.app/api?username=Sudharsang14&theme=tokyonight&hide_border=true&show_icons=true)
+
+![](https://nirzak-streak-stats.vercel.app/?user=Sudharsang14&theme=tokyonight&hide_border=true)
+
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=Sudharsang14&theme=tokyonight&hide_border=true&layout=compact)
+
 </div>
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/sudhxrsxn_) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/sudharsang0714) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:sudharsang0714@gmail.com) 
-
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![mlflow](https://img.shields.io/badge/mlflow-%23d9ead3.svg?style=for-the-badge&logo=numpy&logoColor=blue) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Sudharsang14&theme=date_night&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Sudharsang14&theme=date_night&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Sudharsang14&theme=date_night&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
+---
 
 ## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Sudharsang14&theme=date_night&no-frame=false&no-bg=true&margin-w=4)
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Sudharsang14&limit=5&theme=date_night&combine_all_yearly_contributions=true)
+![](https://github-profile-trophy.vercel.app/?username=Sudharsang14&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4)
 
 ---
-[![](https://visitcount.itsvg.in/api?id=Sudharsang14&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 🌐 Connect With Me
+
+<p align="left">
+<a href="https://linkedin.com/in/sudharsang0714" target="_blank">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="https://github.com/Sudharsang14" target="_blank">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="mailto:sudharsang0714@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+</p>
+
+---
+
+<div align="center">
+
+### 💡 "Turning Data into Insights and Ideas into Intelligent Solutions."
+
+⭐ Thanks for visiting my profile!
+
+</div>
